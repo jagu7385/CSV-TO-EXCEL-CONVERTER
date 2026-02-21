@@ -1,0 +1,27 @@
+2026-02-21 19:22:41,693 - ERROR - CSV file not found.
+2026-02-21 19:25:14,876 - ERROR - CSV file not found.
+2026-02-21 19:26:25,639 - ERROR - Unexpected error: No columns to parse from file
+2026-02-21 19:28:23,325 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:28:26,456 - INFO - Successfully converted to Excel: output/result.xlsx
+2026-02-21 19:32:36,519 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:32:36,857 - INFO - Successfully converted to Excel: output/result.xlsx
+2026-02-21 19:35:13,114 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:35:13,493 - INFO - Successfully converted to Excel: output/result.xlsx
+2026-02-21 19:35:38,813 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:35:39,166 - INFO - Successfully converted to Excel: output/result.xlsx
+2026-02-21 19:38:59,977 - ERROR - Unexpected error: Error tokenizing data. C error: Expected 3 fields in line 5, saw 5
+
+2026-02-21 19:39:25,025 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:39:25,361 - ERROR - Unexpected error: [Errno 13] Permission denied: 'output/result.xlsx'
+2026-02-21 19:40:53,360 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:40:53,750 - INFO - Successfully converted to Excel: output/result_new.xlsx
+2026-02-21 19:44:05,526 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:44:05,852 - ERROR - Unexpected error: [Errno 13] Permission denied: 'output/result_new.xlsx'
+2026-02-21 19:44:14,609 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:44:14,971 - ERROR - Unexpected error: [Errno 13] Permission denied: 'output/result.xlsx'
+2026-02-21 19:45:13,968 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:45:14,322 - INFO - Successfully converted to Excel: output/result2.xlsx
+2026-02-21 19:46:53,658 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:46:53,977 - ERROR - Unexpected error: [Errno 13] Permission denied: 'output/result2.xlsx'
+2026-02-21 19:48:28,641 - INFO - Loaded CSV file: sample.csv
+2026-02-21 19:48:29,025 - INFO - Successfully converted to Excel: output/resul3.xlsx
